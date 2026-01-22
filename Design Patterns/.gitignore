@@ -1,0 +1,7 @@
+# Ignore Java compiled files
+*.class
+
+# Ignore build folders (optional but recommended)
+out/
+target/
+bin/
